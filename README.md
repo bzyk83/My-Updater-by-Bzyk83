@@ -4,9 +4,7 @@ Wtyczka dla systemu Enigma2 do pobierania list kanałów autorstwa bzyk83. Dzia�
 
 Do wersji 1.2.1 wtyczka nazywała się **Bzyk83_Listy**. To ta sama wtyczka, a ustawienia, kopie i pobrana lista zostają po aktualizacji. Po aktualizacji z poziomu wtyczki jej katalog zmieni nazwę z `Bzyk83_Listy` na `MyUpdater_Bzyk83` przy następnym restarcie GUI.
 
-[![Okno wtyczki](screeny/01.jpg)](screeny/01.jpg)
-
-Zrzut pochodzi z wersji 1.2.1, jeszcze z dawną nazwą.
+[![Okno wtyczki My Updater by Bzyk83](screeny/01.jpg)](screeny/01.jpg)
 
 ## Co robi
 

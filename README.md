@@ -8,7 +8,7 @@ Do wersji 1.2.1 wtyczka nazywała się **Bzyk83_Listy**. To ta sama wtyczka, a u
 
 ## Co robi
 
-- Pobiera listy kanałów: HB 13E, 2x1, 3x1, 4x1, 5x1, 6x1 i 8x1. Przy każdej pokazuje datę wersji.
+- Pobiera listy kanałów: HB 13E, 2x1, 3x1, 4x1, 5x1, 6x1 i 8x1. Przy każdej pokazuje datę wersji. Gdy jest nowsza wersja Twojej listy, jej wiersz jest zielony.
 - Przed podmianą zapisuje kopię obecnej listy. Żółty przycisk ją przywraca, a w tunerze zostają 3 ostatnie kopie.
 - Niebieski przycisk włącza autoaktualizację: wtyczka co 12 godzin sprawdza, czy jest nowsza wersja Twojej listy.
 - Gdy pojawi się nowa wersja wtyczki, zapyta, czy ją zainstalować.
